@@ -4,7 +4,7 @@ I am a PhD candidate in Computer Science at the [Australian National University]
 
 My research focuses on adversarial machine learning, the safety and robustness of multimodal foundation models, and physical consistency in world models.
 
-[Homepage](https://u6630774.github.io/mengqi-he/) · [Publications](https://u6630774.github.io/mengqi-he/publications/) · [Hugging Face](https://huggingface.co/ANUHW) · [X](https://x.com/he_mengqi) · [LinkedIn](https://www.linkedin.com/in/mengqi-he-a0643b191/)
+[Homepage](https://u6630774.github.io/mengqi-he/) · [Publications](https://u6630774.github.io/mengqi-he/publications/) · [Hugging Face](https://huggingface.co/ANUHW) · [X](https://x.com/he_mengqi) · [LinkedIn](https://www.linkedin.com/in/mengqi-he-a0643b191/) · [LinkedIn 中文](https://www.linkedin.com/in/mengqi-he-a0643b191/?locale=zh-CN)
 
 ## First-author papers
 
