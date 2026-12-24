@@ -10,8 +10,8 @@ My research focuses on adversarial machine learning, the safety and robustness o
 
 | No. | Venue | Paper |
 | --- | --- | --- |
-| [01] | ICLR 2027 · Accepted | [One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates](https://arxiv.org/abs/2612.30987) |
-| [02] | WACV 2027 · Accepted | [High-Entropy Tokens as Failure Points in Vision-Language Models](https://arxiv.org/abs/2512.21815) |
+| [01] | ICLR 2027 | [One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates](https://arxiv.org/abs/2612.30987) |
+| [02] | WACV 2027 | [High-Entropy Tokens as Failure Points in Vision-Language Models](https://arxiv.org/abs/2512.21815) |
 | [03] | DICTA 2026 · Oral | [Efficient Ensemble Attack for Semantic Segmentation](https://arxiv.org/abs/2607.27465) |
 | [04] | TMLR 2026 | [Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization](https://openreview.net/forum?id=dfX4zpagYF) |
 | [05] | IJCNN 2025 | [A Physical Attack for Segmentation-Based Visual Foundation Models](https://doi.org/10.1109/IJCNN64981.2025.11228187) |
