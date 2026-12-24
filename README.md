@@ -10,21 +10,22 @@ My research focuses on adversarial machine learning, the safety and robustness o
 
 | No. | Venue | Paper |
 | --- | --- | --- |
-| [01] | WACV 2027 · Accepted | [High-Entropy Tokens as Failure Points in Vision-Language Models](https://arxiv.org/abs/2512.21815) |
-| [02] | DICTA 2026 · Oral | [Efficient Ensemble Attack for Semantic Segmentation](https://arxiv.org/abs/2607.27465) |
-| [03] | TMLR 2026 | [Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization](https://openreview.net/forum?id=dfX4zpagYF) |
-| [04] | IJCNN 2025 | [A Physical Attack for Segmentation-Based Visual Foundation Models](https://doi.org/10.1109/IJCNN64981.2025.11228187) |
-| [05] | ADC 2024 | [Transferable Attacks for Semantic Segmentation](https://doi.org/10.1007/978-981-96-1242-0_28) |
-| [06] | IEEE Access 2022 | [Weakly Supervised Semantic and Attentive Data Mixing Augmentation for Fine-Grained Visual Categorization](https://doi.org/10.1109/ACCESS.2022.3163302) |
-| [07] | arXiv 2022 · Preprint | [Salient Object Detection via Bounding-box Supervision](https://arxiv.org/abs/2205.05245) |
+| [01] | ICLR 2027 · Accepted | [One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates](https://arxiv.org/abs/2612.30987) |
+| [02] | WACV 2027 · Accepted | [High-Entropy Tokens as Failure Points in Vision-Language Models](https://arxiv.org/abs/2512.21815) |
+| [03] | DICTA 2026 · Oral | [Efficient Ensemble Attack for Semantic Segmentation](https://arxiv.org/abs/2607.27465) |
+| [04] | TMLR 2026 | [Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization](https://openreview.net/forum?id=dfX4zpagYF) |
+| [05] | IJCNN 2025 | [A Physical Attack for Segmentation-Based Visual Foundation Models](https://doi.org/10.1109/IJCNN64981.2025.11228187) |
+| [06] | ADC 2024 | [Transferable Attacks for Semantic Segmentation](https://doi.org/10.1007/978-981-96-1242-0_28) |
+| [07] | IEEE Access 2022 | [Weakly Supervised Semantic and Attentive Data Mixing Augmentation for Fine-Grained Visual Categorization](https://doi.org/10.1109/ACCESS.2022.3163302) |
+| [08] | arXiv 2022 · Preprint | [Salient Object Detection via Bounding-box Supervision](https://arxiv.org/abs/2205.05245) |
 
 ## Co-authored papers
 
 | No. | Venue | Paper |
 | --- | --- | --- |
-| [08] | CVPR 2026 · Highlight | [All Roads Lead to Rome: Incentivizing Divergent Thinking in Vision-Language Models](https://xytian1008.github.io/MUPO/) |
-| [09] | ICLR 2026 | [More Thought, Less Accuracy? On the Dual Nature of Reasoning in Vision-Language Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d8a19c815a8bef25e6094e87f963d28e-Abstract-Conference.html) |
-| [10] | ICLR 2025 | [Black Sheep in the Herd: Playing with Spuriously Correlated Attributes for Vision-Language Recognition](https://proceedings.iclr.cc/paper_files/paper/2025/hash/530eb593743559fa3c926a1fc1f520e9-Abstract-Conference.html) |
+| [09] | CVPR 2026 · Highlight | [All Roads Lead to Rome: Incentivizing Divergent Thinking in Vision-Language Models](https://xytian1008.github.io/MUPO/) |
+| [10] | ICLR 2026 | [More Thought, Less Accuracy? On the Dual Nature of Reasoning in Vision-Language Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d8a19c815a8bef25e6094e87f963d28e-Abstract-Conference.html) |
+| [11] | ICLR 2025 | [Black Sheep in the Herd: Playing with Spuriously Correlated Attributes for Vision-Language Recognition](https://proceedings.iclr.cc/paper_files/paper/2025/hash/530eb593743559fa3c926a1fc1f520e9-Abstract-Conference.html) |
 
 ## Code
 
